@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Birthday Letter for Miss Naureen ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --ivory:#f8efdf;
+ --paper:#fffaf0;
+ --maroon:#641d30;
+ --cherry:#bd3548;
+ --deep:#481624;
+ --gold:#bd9663;
+ --ink:#45302e;
+ --soft:#ead8c4;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+ background:var(--ivory);
+ color:var(--ink);
+ font-family:'Cormorant Garamond',serif;
+ overflow-x:hidden;
+}
+
+button{font-family:inherit;cursor:pointer}
+
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:15;
+ pointer-events:none;
+ opacity:.13;
+ background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");
+}
+
+#particles{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:12;
+ overflow:hidden;
+}
+
+.particle{
+ position:absolute;
+ top:-30px;
+ animation:fall linear infinite;
+ opacity:.7;
+}
+
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(400deg);opacity:0}
+}
+
+section{
+ min-height:85vh;
+ padding:90px 8%;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ position:relative;
+}
+
+.hero{
+ min-height:100vh;
+ background:radial-gradient(ellipse,#fffaf0,#ead9c0);
+ overflow:hidden;
+}
+
+.hero:before,.hero:after{
+ content:"❦";
+ position:absolute;
+ font-size:150px;
+ color:#641d3015;
+}
+.hero:before{top:0;left:-30px}
+.hero:after{bottom:0;right:-30px}
+
+.eyebrow{
+ font-size:13px;
+ letter-spacing:5px;
+ text-transform:uppercase;
+ color:var(--cherry);
+ margin-bottom:20px;
+}
+
+.script{
+ font-family:'Great Vibes',cursive;
+ font-weight:400;
+ color:var(--maroon);
+}
+
+.hero .script{font-size:clamp(60px,10vw,105px)}
+
+.hero h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(43px,8vw,86px);
+ color:var(--maroon);
+ letter-spacing:3px;
+ margin:10px 0;
+}
+
+.hero p{
+ font-size:23px;
+ line-height:1.7;
+ max-width:570px;
+ margin:20px auto 30px;
+}
+
+.ornament{
+ color:var(--gold);
+ font-size:25px;
+ letter-spacing:12px;
+ margin:22px;
+}
+
+.btn{
+ background:var(--maroon);
+ color:var(--ivory);
+ padding:14px 28px;
+ border:1px solid var(--maroon);
+ letter-spacing:2px;
+ text-transform:uppercase;
+ font-size:13px;
+ transition:.3s;
+ margin:5px;
+}
+
+.btn:hover{
+ background:var(--cherry);
+ transform:translateY(-3px);
+}
+
+.btn-outline{
+ background:transparent;
+ color:var(--maroon);
+}
+.btn-outline:hover{color:white}
+
+.title{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(35px,6vw,55px);
+ color:var(--maroon);
+ font-weight:500;
+ margin-bottom:15px;
+}
+
+.divider{
+ width:120px;
+ height:1px;
+ background:var(--gold);
+ margin:20px auto 38px;
+ position:relative;
+}
+
+.divider:after{
+ content:"✦";
+ position:absolute;
+ top:-12px;
+ left:50%;
+ transform:translateX(-50%);
+ background:var(--ivory);
+ padding:0 10px;
+ color:var(--gold);
+}
+
+.card{
+ max-width:790px;
+ width:100%;
+ background:var(--paper);
+ padding:48px;
+ border:1px solid #d9c5a5;
+ outline:1px solid #d9c5a5;
+ outline-offset:7px;
+ box-shadow:0 15px 40px #402c2b12;
+ position:relative;
+}
+
+.card:before,.card:after{
+ content:"✦";
+ position:absolute;
+ color:var(--gold);
+ font-size:22px;
+}
+.card:before{top:12px;left:15px}
+.card:after{bottom:12px;right:15px}
+
+.card p{
+ font-size:21px;
+ line-height:1.85;
+ margin:14px 0;
+}
+
+.letter{
+ max-width:820px;
+ width:100%;
+ text-align:left;
+ background:var(--paper);
+ padding:50px;
+ border:1px solid #ddc8a9;
+ box-shadow:10px 10px 0 #641d3010;
+ position:relative;
+}
+
+.letter:before{
+ content:"♡";
+ position:absolute;
+ top:12px;
+ right:20px;
+ font-size:25px;
+ color:var(--cherry);
+}
+
+.letter p{
+ font-size:21px;
+ line-height:1.9;
+ margin:15px 0;
+}
+
+.memories{background:#eee0cf}
+
+.memory-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:24px;
+ max-width:1050px;
+ width:100%;
+}
+
+.memory{
+ background:var(--paper);
+ color:var(--ink);
+ padding:30px 23px;
+ min-height:270px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ border:1px solid #d5b997;
+ box-shadow:5px 8px 15px #00000012;
+ transition:.3s;
+}
+
+.memory:nth-child(even){transform:rotate(1deg)}
+.memory:nth-child(odd){transform:rotate(-1deg)}
+.memory:hover{transform:translateY(-7px) rotate(0)}
+.memory .icon{font-size:43px;margin-bottom:15px}
+
+.memory h3{
+ font-family:'Playfair Display',serif;
+ font-size:24px;
+ color:var(--maroon);
+}
+
+.memory p{
+ font-size:19px;
+ line-height:1.7;
+ margin-top:12px;
+}
+
+.scrapbook-note{
+ margin-top:35px;
+ max-width:650px;
+ font-size:21px;
+ font-style:italic;
+ line-height:1.7;
+ color:var(--maroon);
+}
+
+.appreciation{background:var(--ivory)}
+
+.traits{
+ display:flex;
+ flex-wrap:wrap;
+ gap:13px;
+ justify-content:center;
+ margin-top:25px;
+}
+
+.trait{
+ padding:12px 21px;
+ border:1px solid var(--cherry);
+ border-radius:30px;
+ color:var(--maroon);
+ font-size:19px;
+ background:#fffaf0;
+}
+
+.media{
+ background:#6b2539;
+ color:var(--ivory);
+}
+
+.media .title{color:var(--ivory)}
+.media .divider:after{background:#6b2539}
+.media .card{color:var(--ink)}
+
+.cake-section{
+ background:radial-gradient(ellipse,#fffaf0,#f0e0ca);
+ min-height:100vh;
+}
+
+.cake-display{
+ position:relative;
+ margin:35px 0;
+ width:260px;
+ height:230px;
+ display:flex;
+ justify-content:center;
+ align-items:flex-end;
+}
+
+.cake-base{
+ position:absolute;
+ bottom:10px;
+ width:225px;
+ height:105px;
+ background:#8d3948;
+ border-radius:12px 12px 20px 20px;
+ box-shadow:0 12px 0 #642334,0 18px 20px #0002;
+ transition:.6s;
+}
+
+.cake-base:before{
+ content:"";
+ position:absolute;
+ top:0;
+ left:0;
+ width:100%;
+ height:32px;
+ border-radius:50%;
+ background:#f7d8d0;
+ border-bottom:6px dotted #bd9663;
+}
+
+.cake-base:after{
+ content:"";
+ position:absolute;
+ top:40px;
+ left:15px;
+ width:195px;
+ height:8px;
+ background:#f4d5cb;
+ border-radius:50%;
+}
+
+.cake-top{
+ position:absolute;
+ bottom:110px;
+ width:225px;
+ height:42px;
+ background:#f5d6c9;
+ border-radius:50%;
+ border:5px solid #bd9663;
+}
+
+.cherry{
+ position:absolute;
+ bottom:135px;
+ z-index:2;
+ font-size:23px;
+}
+.cherry.one{left:75px}
+.cherry.two{left:118px}
+.cherry.three{left:158px}
+
+.candle{
+ position:absolute;
+ bottom:145px;
+ z-index:3;
+ width:9px;
+ height:38px;
+ background:repeating-linear-gradient(45deg,#fff0d9 0 5px,#bd3548 5px 10px);
+ border-radius:3px;
+}
+.candle.one{left:100px}
+.candle.two{left:127px}
+.candle.three{left:154px}
+
+.flame{
+ position:absolute;
+ width:13px;
+ height:20px;
+ background:#ffbc48;
+ border-radius:50% 50% 50% 0;
+ transform:rotate(-45deg);
+ top:-21px;
+ left:-2px;
+ box-shadow:0 0 13px #f8a52b;
+ animation:flicker .5s infinite alternate;
+}
+
+@keyframes flicker{
+ from{transform:rotate(-45deg) scale(.9)}
+ to{transform:rotate(-45deg) scale(1.1)}
+}
+
+.cake-display.blown .flame{display:none}
+
+.cake-display.cut .cake-base{
+ clip-path:polygon(0 0,100% 0,100% 100%,0 100%);
+}
+
+.cake-display.cut:after{
+ content:"🍰";
+ position:absolute;
+ right:-30px;
+ bottom:65px;
+ font-size:45px;
+ animation:knife .6s ease;
+}
+
+@keyframes knife{
+ from{transform:translateX(-80px) rotate(-30deg)}
+ to{transform:translateX(0) rotate(0)}
+}
+
+.cake-message{
+ font-size:21px;
+ color:var(--cherry);
+ min-height:38px;
+ margin:15px;
+}
+
+.quiz{background:#ead9c6}
+
+.quiz-box{
+ max-width:650px;
+ width:100%;
+ background:var(--paper);
+ padding:40px;
+ border:1px solid var(--gold);
+}
+
+.quiz-box h3{
+ font-family:'Playfair Display',serif;
+ color:var(--maroon);
+ font-size:26px;
+ margin-bottom:25px;
+}
+
+.answers{display:grid;gap:12px}
+
+.answer{
+ padding:14px;
+ border:1px solid #c5a98c;
+ background:transparent;
+ color:var(--ink);
+ font-size:19px;
+ transition:.2s;
+}
+
+.answer:hover{
+ background:var(--maroon);
+ color:white;
+}
+
+#feedback{
+ font-size:20px;
+ color:var(--maroon);
+ margin-top:22px;
+ line-height:1.5;
+}
+
+.certificate-section{background:#eadbca}
+
+.certificate{
+ max-width:780px;
+ width:100%;
+ background:var(--paper);
+ color:var(--ink);
+ padding:55px 30px;
+ border:9px double var(--gold);
+ outline:1px solid var(--gold);
+ outline-offset:-18px;
+}
+
+.certificate h2{
+ font-family:'Playfair Display',serif;
+ font-size:40px;
+ color:var(--maroon);
+}
+
+.certificate p{
+ font-size:21px;
+ line-height:1.8;
+ margin:15px;
+}
+
+.certificate .script{font-size:52px}
+
+.gift-section{background:#f0e1d0}
+
+.gift-box{
+ font-size:105px;
+ margin:25px;
+ cursor:pointer;
+ display:inline-block;
+ transition:.4s;
+}
+
+.gift-box:hover{transform:scale(1.15) rotate(8deg)}
+
+#gift-message{
+ max-width:650px;
+ font-size:22px;
+ line-height:1.8;
+ margin:20px auto;
+}
+
+.final{
+ min-height:100vh;
+ background:linear-gradient(135deg,#481624,#7d293e,#a13c50);
+ color:var(--ivory);
+}
+
+.final .title{color:var(--ivory)}
+.final .script{color:#f1cba8}
+
+.final p{
+ max-width:650px;
+ font-size:23px;
+ line-height:1.8;
+ margin:20px auto;
+}
+
+.final .signature{font-size:65px}
+
+footer{
+ background:#3c1825;
+ color:#ead9c0;
+ text-align:center;
+ padding:25px;
+ font-size:17px;
+}
+
+#musicBtn{
+ position:fixed;
+ right:16px;
+ bottom:18px;
+ z-index:25;
+ border-radius:40px;
+ padding:12px 18px;
+ background:var(--maroon);
+ color:var(--ivory);
+ border:1px solid #8a4657;
+ box-shadow:0 4px 15px #0002;
+}
+
+@media(max-width:600px){
+ section{padding:75px 7%}
+ .card,.letter{padding:32px 23px}
+ .card p,.letter p{font-size:19px}
+ .quiz-box{padding:28px 18px}
+ .certificate{padding:45px 20px}
+ .cake-display{transform:scale(.9)}
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<button id="musicBtn" onclick="toggleMusic()">♫ Play music</button>
+
+<!-- OPENING -->
+<section class="hero" id="home">
+ <div class="eyebrow">A little something made especially for you</div>
+ <div class="ornament">✦ ❧ ✦</div>
+
+ <div class="script">Happy Birthday</div>
+ <h1>MISS NAUREEN</h1>
+
+ <p>
+ For someone I may not have known as closely
+ as I would have liked, but someone whose
+ presence and kindness I will always remember.
+ </p>
+
+ <div class="ornament">❦ ✧ ❦</div>
+
+ <button class="btn" onclick="go('letter')">
+ Open your little surprise ♡
+ </button>
+</section>
+
+<!-- PERSONAL LETTER -->
+<section id="letter">
+ <div class="eyebrow">A letter I've wanted to write</div>
+ <h2 class="title">Dear Miss Naureen,</h2>
+ <div class="divider"></div>
+
+ <div class="letter">
+  <p class="script" style="font-size:43px">
+   To someone I have always admired,
+  </p>
+
+  <p>
+   I honestly don't know where to begin, because
+   there are so many little things I want to say.
+   First of all, happiest birthday!
+  </p>
+
+  <p>
+   I know we weren't particularly close, and
+   I probably never got around to knowing you
+   as much as I would have liked. There were
+   so many times when I wanted to come up
+   and talk to you, have a proper conversation
+   or simply get to know you better, but
+   somehow I never really had the courage
+   or confidence to do so.
+  </p>
+
+  <p>
+   But even from a distance, you were someone
+   I genuinely admired. There was something
+   about your personality, your energy and
+   the way you carried yourself that always
+   made you stand out to me.
+  </p>
+
+  <p>
+   You have such a lovely, jolly and easygoing
+   personality. I love how you take things
+   in stride, how you make people comfortable
+   and, most importantly, how you value
+   everyone's opinions. You understand that
+   everyone has a different personality,
+   and you make an effort to consider that
+   instead of expecting everyone to be the same.
+  </p>
+
+  <p>
+   The way you encourage people, listen to
+   their ideas and make them feel included
+   is something I have always appreciated.
+   You might see these things as ordinary,
+   but they genuinely leave an impression.
+  </p>
+
+  <p>
+   And although I may not have expressed
+   it properly at the time, I always looked
+   up to you. You were someone who inspired
+   me, and I hope you know that.
+  </p>
+
+  <p class="script" style="font-size:40px">
+   Some people are admired quietly, too. ♡
+  </p>
+ </div>
+</section>
+
+<!-- SCRAPBOOK MEMORIES -->
+<section class="memories" id="memories">
+
+ <div class="eyebrow">Pages from an old memory book</div>
+ <h2 class="title">Little moments I miss</h2>
+ <div class="divider"></div>
+
+ <p style="font-size:21px;max-width:650px;line-height:1.7;margin-bottom:35px">
+  Not every memory has to be extraordinary
+  to become something worth remembering.
+  Sometimes, it is the smallest moments
+  that stay with us.
+ </p>
+
+ <div class="memory-grid">
+
+  <div class="memory">
+   <div class="icon">🌿🌷</div>
+   <h3>The Nursery Visit</h3>
+   <p>
+    That day at the nursery, taking clips
+    of all the flowers and leaves.
+    It was such a simple outing, but
+    I still remember the little videos
+    we made and the things we captured.
+   </p>
+  </div>
+
+  <div class="memory">
+   <div class="icon">🍃🎬</div>
+   <h3>The Reverse Video</h3>
+   <p>
+    And who could forget you walking while
+    we threw leaves at you and recorded it?
+    The plan to turn that clip into a reverse
+    video made the whole moment even more
+    memorable. Such a random little memory!
+   </p>
+  </div>
+
+  <div class="memory">
+   <div class="icon">📷</div>
+   <h3>Back in Grade 9</h3>
+   <p>
+    You taught me the difference between
+    portrait and landscape pictures, helped
+    me understand how to use the camera
+    and introduced me to different aspects
+    of working with media. I still appreciate
+    you taking the time to teach me.
+   </p>
+  </div>
+
+  <div class="memory">
+   <div class="icon">🎬♡</div>
+   <h3>Being Part of Your Team</h3>
+   <p>
+    Getting the chance to work in your team,
+    discuss ideas and be involved in things
+    with you. I really miss those days,
+    the conversations and even the little
+    discussions that happened along the way.
+   </p>
+  </div>
+
+ </div>
+
+ <div class="scrapbook-note">
+  "Some moments pass by without us realising
+  how much we will miss them later."
+ </div>
+</section>
+
+<!-- THE DAYS I MISS -->
+<section>
+ <div class="eyebrow">A little something I never said</div>
+ <h2 class="title">If only I had spoken more</h2>
+ <div class="divider"></div>
+
+ <div class="card">
+  <p>
+   Looking back, I sometimes wish I had
+   been a little more confident around you.
+   I wish I had approached you more often,
+   started more conversations and taken
+   more chances to get to know you.
+  </p>
+
+  <p>
+   Maybe I was a little hesitant, maybe
+   I overthought things, or maybe I just
+   didn't know how to approach you.
+   But I genuinely wanted to.
+  </p>
+
+  <p>
+   And now, when I think about those days,
+   I find myself missing the little moments
+   I did get to share with you.
+  </p>
+
+  <p>
+   I miss working with you, discussing things,
+   being involved in your team and those
+   random interactions that I probably
+   didn't appreciate enough at the time.
+  </p>
+
+  <p>
+   I miss the Grade 9 lessons, learning
+   about portrait and landscape pictures,
+   the nursery videos, the opportunities
+   and the feeling of being included.
+  </p>
+
+  <p>
+   I suppose that's the thing about memories:
+   sometimes you only realise how special
+   an ordinary day was once it becomes
+   something you can only look back on.
+  </p>
+
+  <p class="script" style="font-size:42px">
+   And I really do miss those days. ♡
+  </p>
+ </div>
+</section>
+
+<!-- PERSONALITY -->
+<section class="appreciation">
+ <div class="eyebrow">Things I admire about you</div>
+ <h2 class="title">Simply, Miss Naureen</h2>
+ <div class="divider"></div>
+
+ <div class="card">
+  <p>
+   One of my favourite things about you
+   is how naturally you make people feel
+   comfortable.
+  </p>
+
+  <p>
+   You are jolly, chill and approachable.
+   You don't make everything feel complicated,
+   and you have a way of making people
+   feel that their opinions matter.
+  </p>
+
+  <p>
+   I admire how you consider everyone's
+   individuality, how you encourage your
+   students and how you make an effort
+   to include people.
+  </p>
+
+  <p>
+   You have this lovely balance of being
+   someone people can laugh with and
+   someone they can genuinely look up to.
+  </p>
+
+  <p>
+   And I hope you continue to be exactly
+   the person you are.
+  </p>
+
+  <div class="traits">
+   <span class="trait">♡ Jolly</span>
+   <span class="trait">✦ Easygoing</span>
+   <span class="trait">❀ Understanding</span>
+   <span class="trait">♡ Supportive</span>
+   <span class="trait">✧ Encouraging</span>
+   <span class="trait">❦ Thoughtful</span>
+   <span class="trait">♡ Inspiring</span>
+  </div>
+ </div>
+</section>
+
+<!-- MEDIA TEAM -->
+<section class="media">
+ <div class="eyebrow" style="color:#f0d9c2">
+  A thank you I genuinely mean
+ </div>
+
+ <h2 class="title">Thank you for giving me a chance</h2>
+ <div class="divider"></div>
+
+ <div class="card">
+  <p>
+   I especially want to thank you for giving
+   me the opportunity to become a part
+   of the media team.
+  </p>
+
+  <p>
+   I don't think I ever properly expressed
+   how much that meant to me. Being included,
+   getting to work with your team and having
+   the chance to discuss ideas with you
+   were experiences I genuinely valued.
+  </p>
+
+  <p>
+   I loved having the opportunity to learn,
+   create and become involved in something
+   I was interested in.
+  </p>
+
+  <p>
+   I will always remember the things you
+   taught me, the camera lessons back in
+   Grade 9 and the trust you showed when
+   you let me use your camera.
+  </p>
+
+  <p>
+   Sometimes, a person doesn't even realise
+   how much of an impact a small opportunity
+   can have on someone else.
+   You gave me one, and I am genuinely
+   grateful for it.
+  </p>
+
+  <p class="script" style="font-size:43px">
+   Thank you for being part of my journey. ♡
+  </p>
+ </div>
+</section>
+
+<!-- INTERACTIVE CAKE -->
+<section class="cake-section" id="cake">
+
+ <div class="eyebrow">Now, a little birthday magic</div>
+ <h2 class="title">A cake for Miss Naureen</h2>
+ <div class="divider"></div>
+
+ <p style="font-size:21px">
+  Make a wish. You deserve all the happiness!
+ </p>
+
+ <div class="cake-display" id="cakeDisplay">
+  <div class="cake-base"></div>
+  <div class="cake-top"></div>
+
+  <span class="cherry one">🍒</span>
+  <span class="cherry two">🍒</span>
+  <span class="cherry three">🍒</span>
+
+  <div class="candle one"><div class="flame"></div></div>
+  <div class="candle two"><div class="flame"></div></div>
+  <div class="candle three"><div class="flame"></div></div>
+ </div>
+
+ <p class="cake-message" id="cakeMessage">
+  Three candles for a very special birthday.
+ </p>
+
+ <button class="btn" onclick="blowCandles()">
+  Blow out the candles ✨
+ </button>
+
+ <button class="btn btn-outline" onclick="cutCake()">
+  Cut the cake ♡
+ </button>
+
+ <p id="cakeResult" style="font-size:45px;margin-top:20px"></p>
+</section>
+
+<!-- QUIZ -->
+<section class="quiz" id="quiz">
+
+ <div class="eyebrow">A little birthday game</div>
+ <h2 class="title">The Miss Naureen Quiz</h2>
+ <div class="divider"></div>
+
+ <div class="quiz-box">
+  <p style="margin-bottom:20px;font-size:18px">
+   Let's see how well you remember these little moments!
+  </p>
+
+  <h3 id="question"></h3>
+  <div class="answers" id="answers"></div>
+  <p id="feedback"></p>
+
+  <button class="btn" id="nextBtn"
+   onclick="nextQuestion()" style="display:none">
+   Next question →
+  </button>
+ </div>
+</section>
+
+<!-- CERTIFICATE -->
+<section class="certificate-section">
+
+ <div class="eyebrow">An honorary recognition</div>
+
+ <div class="certificate">
+  <div class="ornament">✦ ❦ ✦</div>
+
+  <p style="letter-spacing:4px;text-transform:uppercase">
+   This certificate is proudly presented to
+  </p>
+
+  <h2>MISS NAUREEN</h2>
+
+  <div class="script">
+   The Extraordinary Teacher Award
+  </div>
+
+  <p>
+   In recognition of your kindness,
+   encouragement, understanding and
+   the countless little ways you make
+   a difference in the lives of your students.
+  </p>
+
+  <p>
+   For listening to every voice,
+   celebrating individuality, inspiring
+   confidence and making people feel valued.
+  </p>
+
+  <div class="ornament">❦ ✧ ❦</div>
+
+  <p style="font-style:italic">
+   Presented with admiration and appreciation.
+  </p>
+
+  <div style="border-top:1px solid #bd9663;
+   display:inline-block;padding-top:15px;margin-top:20px">
+
+   <p style="font-size:17px">Presented by</p>
+
+   <div class="script" style="font-size:38px">
+    Shekinah ♡
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- GIFT -->
+<section class="gift-section">
+
+ <div class="eyebrow">One final surprise</div>
+ <h2 class="title">A little gift for you</h2>
+ <div class="divider"></div>
+
+ <p style="font-size:21px">
+  Every special person deserves a little something.
+ </p>
+
+ <div class="gift-box" id="giftBox" onclick="openGift()">
+  🎁
+ </div>
+
+ <p style="font-size:18px">
+  Tap the gift to unwrap it!
+ </p>
+
+ <div id="gift-message"></div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+
+ <div class="ornament" style="color:#edc69a">
+  ✦ ❦ ✦
+ </div>
+
+ <div class="script">And finally...</div>
+
+ <h2 class="title">HAPPY BIRTHDAY</h2>
+
+ <h2 style="font-family:'Playfair Display',serif;
+ font-size:clamp(40px,8vw,75px);color:#f0cba6">
+  MISS NAUREEN!
+ </h2>
+
+ <p>
+  I hope this year brings you beautiful
+  memories, endless happiness, countless
+  reasons to smile and all the appreciation
+  you deserve.
+ </p>
+
+ <p>
+  Thank you for the opportunities,
+  the encouragement, the lessons
+  and the memories.
+ </p>
+
+ <p>
+  I may not have said all of this
+  when I had the chance, but I hope
+  this little birthday surprise says
+  at least a part of it.
+ </p>
+
+ <div class="ornament" style="color:#edc69a">
+  ❦ ✧ ❦
+ </div>
+
+ <div class="script" style="font-size:47px">
+  From,
+ </div>
+
+ <div class="signature">Shekinah ♡</div>
+
+ <button class="btn"
+ style="background:var(--ivory);color:var(--maroon);margin-top:30px"
+ onclick="go('home')">
+  Revisit your birthday surprise ↑
+ </button>
+</section>
+
+<footer>
+ Made with appreciation, memories and a little bit of magic.
+ <br>
+ A birthday tribute to Miss Naureen. ♡
+</footer>
+
+<script>
+
+// FALLING SPARKLES
+const particleBox=document.getElementById('particles');
+
+for(let i=0;i<50;i++){
+ const p=document.createElement('span');
+ p.className='particle';
+ p.innerHTML=['✦','✧','⋆','❋','♡'][Math.floor(Math.random()*5)];
+ p.style.left=Math.random()*100+'%';
+ p.style.animationDuration=(6+Math.random()*10)+'s';
+ p.style.animationDelay=(-Math.random()*15)+'s';
+ p.style.fontSize=(10+Math.random()*17)+'px';
+ p.style.color=['#bd9663','#bd3548','#641d30'][Math.floor(Math.random()*3)];
+ particleBox.appendChild(p);
+}
+
+// NAVIGATION
+function go(id){
+ document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+// SOFT, SLIGHTLY UPBEAT ORIGINAL BIRTHDAY MUSIC
+// Gentle plucked notes, warm chords and a light rhythmic pulse.
+let audioContext=null;
+let musicPlaying=false;
+let musicTimer=null;
+let musicStep=0;
+
+const tempo=480;
+
+const melody=[
+ 523.25,659.25,783.99,659.25,
+ 587.33,698.46,880.00,698.46,
+ 523.25,659.25,783.99,987.77,
+ 880.00,783.99,659.25,587.33
+];
+
+const chordProgression=[
+ [261.63,329.63,392.00],
+ [293.66,349.23,440.00],
+ [246.94,329.63,392.00],
+ [261.63,349.23,440.00]
+];
+
+function playTone(freq,start,duration,volume,type='sine'){
+ const osc=audioContext.createOscillator();
+ const gain=audioContext.createGain();
+
+ osc.type=type;
+ osc.frequency.setValueAtTime(freq,start);
+
+ gain.gain.setValueAtTime(0.0001,start);
+ gain.gain.exponentialRampToValueAtTime(volume,start+0.025);
+ gain.gain.exponentialRampToValueAtTime(0.0001,start+duration);
+
+ osc.connect(gain);
+ gain.connect(audioContext.destination);
+
+ osc.start(start);
+ osc.stop(start+duration+0.03);
+}
+
+function playMusicStep(){
+ if(!musicPlaying)return;
+
+ const now=audioContext.currentTime;
+ const step=musicStep%16;
+ const chord=chordProgression[Math.floor(step/4)];
+
+ // Warm, soft background chords
+ if(step%4===0){
+  chord.forEach((freq,index)=>{
+   playTone(freq,now+index*.035,1.7,.018,'sine');
+  });
+
+  // Gentle low note to give the music a little lift
+  playTone(chord[0]/2,now,1.1,.035,'triangle');
+ }
+
+ // Light, bouncy melody
+ playTone(melody[step],now,.42,.045,'sine');
+
+ // A soft rhythmic note on alternating beats
+ if(step%2===0){
+  playTone(130.81,now,.16,.012,'triangle');
+ }
+
+ musicStep++;
+}
+
+async function toggleMusic(){
+ if(!audioContext){
+  audioContext=new(window.AudioContext||window.webkitAudioContext)();
+ }
+
+ if(audioContext.state==='suspended'){
+  await audioContext.resume();
+ }
+
+ if(!musicPlaying){
+  musicPlaying=true;
+  playMusicStep();
+  musicTimer=setInterval(playMusicStep,tempo);
+  document.getElementById('musicBtn').innerText='♫ Pause music';
+ }else{
+  musicPlaying=false;
+  clearInterval(musicTimer);
+  await audioContext.suspend();
+  document.getElementById('musicBtn').innerText='♫ Play music';
+ }
+}
+
+// BLOW CANDLES
+let candlesBlown=false;
+let cakeCut=false;
+
+function blowCandles(){
+ if(candlesBlown)return;
+ candlesBlown=true;
+
+ document.getElementById('cakeDisplay').classList.add('blown');
+
+ document.getElementById('cakeMessage').innerText=
+ 'Your wish is officially sent to the universe! ♡';
+}
+
+// CUT CAKE
+function cutCake(){
+ if(cakeCut)return;
+ cakeCut=true;
+
+ document.getElementById('cakeDisplay').classList.add('cut');
+
+ document.getElementById('cakeMessage').innerText=
+ 'A slice of happiness, just for you!';
+
+ document.getElementById('cakeResult').innerText='🍰 🍰 ✨';
+}
+
+// QUIZ
+const questions=[
+ {
+  q:'Where did we go to take clips of flowers and leaves?',
+  a:['A shopping mall','A nursery','A beach'],
+  correct:1,
+  message:'The nursery! A lovely little outing to remember.'
+ },
+ {
+  q:'What did we record while Miss Naureen was walking?',
+  a:['Throwing leaves at her','A dance performance','A classroom lesson'],
+  correct:0,
+  message:'The leaf-throwing clip! Imagine seeing it in reverse.'
+ },
+ {
+  q:'What did Miss Naureen teach me in Grade 9?',
+  a:['Portrait and landscape photography','How to paint','How to play an instrument'],
+  correct:0,
+  message:'Portrait and landscape pictures! I still appreciate those lessons.'
+ },
+ {
+  q:'Which opportunity did Miss Naureen give me?',
+  a:['Joining a sports team','Joining a music club','Becoming part of the media team'],
+  correct:2,
+  message:'The media team! An opportunity I will always appreciate.'
+ }
+];
+
+let current=0;
+let score=0;
+let answered=false;
+
+function loadQuestion(){
+ answered=false;
+
+ const q=questions[current];
+
+ document.getElementById('question').innerText=q.q;
+ document.getElementById('feedback').innerText='';
+ document.getElementById('nextBtn').style.display='none';
+
+ const box=document.getElementById('answers');
+ box.innerHTML='';
+
+ q.a.forEach((option,i)=>{
+  const b=document.createElement('button');
+  b.className='answer';
+  b.innerText=option;
+  b.onclick=()=>answer(i);
+  box.appendChild(b);
+ });
+}
+
+function answer(i){
+ if(answered)return;
+ answered=true;
+
+ const q=questions[current];
+
+ if(i===q.correct)score++;
+
+ document.getElementById('feedback').innerText=
+ (i===q.correct?'♡ Correct! ':'A lovely try! ')+q.message;
+
+ document.getElementById('nextBtn').style.display='inline-block';
+}
+
+function nextQuestion(){
+ current++;
+
+ if(current<questions.length){
+  loadQuestion();
+ }else{
+  document.getElementById('question').innerText=
+  'You completed the birthday quiz! ♡';
+
+  document.getElementById('answers').innerHTML='';
+
+  document.getElementById('feedback').innerText=
+  'Your score: '+score+'/'+questions.length+
+  '. Miss Naureen deserves 100/100!';
+
+  document.getElementById('nextBtn').style.display='none';
+ }
+}
+
+loadQuestion();
+
+// OPEN GIFT
+let giftOpened=false;
+
+function openGift(){
+ if(giftOpened)return;
+ giftOpened=true;
+
+ document.getElementById('giftBox').innerText='💝';
+
+ document.getElementById('gift-message').innerHTML=
+ 'Dear Miss Naureen,<br><br>'+
+ 'I might not have been the student who '+
+ 'talked to you the most, and I might not '+
+ 'have always found the courage to approach '+
+ 'you, but please know that I genuinely '+
+ 'admired you and appreciated every little '+
+ 'opportunity you gave me.<br><br>'+
+ 'From teaching me about portrait and '+
+ 'landscape pictures to helping me learn '+
+ 'how to use a camera, from including me '+
+ 'in your team to all those little '+
+ 'discussions, every moment meant something '+
+ 'to me.<br><br>'+
+ 'I hope life gives you as much happiness '+
+ 'as you have given the people around you.<br><br>'+
+ '<span style="font-family:Great Vibes,cursive;'+
+ 'font-size:42px;color:#641d30">'+
+ 'You are appreciated, always. ♡</span>';
+}
+
+</script>
+
+</body>
+</html>
